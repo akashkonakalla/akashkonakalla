@@ -1,97 +1,40 @@
 # Akash Konakalla
 
-### Java Backend Developer | Software Engineer | Spring Boot | REST APIs | MySQL
+**Java Backend Developer · Hyderabad, India** · [LinkedIn](https://www.linkedin.com/in/akashkonakalla/)
 
-**Akash Konakalla** is a Computer Science and Engineering graduate focused on Java backend development and full-stack application engineering. I build practical software using **Java, Spring Boot, Spring Data JPA, REST APIs, MySQL, and React.js**.
+I build REST APIs with Java, Spring Boot and MySQL, and use React for the interfaces that connect to them. I'm open to backend and full-stack software engineering roles.
 
-My interests include backend engineering, API design, database-driven applications, problem solving, and reliable software delivery.
+## Selected projects
 
-<p align="left">
-  <a href="https://github.com/akashkonakalla"><img src="https://img.shields.io/badge/GitHub-akashkonakalla-181717?style=for-the-badge&logo=github" alt="Akash Konakalla on GitHub" /></a>
-  <a href="https://www.linkedin.com/in/akashkonakalla/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect with Akash Konakalla on LinkedIn" /></a>
-</p>
+### [Patient Health Insights](https://github.com/akashkonakalla/patient-health-insights)
 
----
+I built a React dashboard and a Spring Boot API for managing patient records and tracking follow-ups. The API validates requests, handles errors and uses Spring Data JPA to store records in MySQL. I documented the endpoints with Swagger.
 
-## Tech Stack
+### [Personalized Learning Application](https://github.com/akashkonakalla/HCL-Personalized-Learning-Application) · [Live demo](https://personalized-learning-application.vercel.app/)
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,react,js,html,css,mysql,git,github,docker,jenkins,linux&perline=6" alt="Java, Spring Boot, React, JavaScript, HTML, CSS, MySQL, Git, GitHub, Docker, Jenkins and Linux" />
-</p>
+During my **HCLTech software development internship** (February–May 2026), I contributed to a learning app that uses generative AI to personalize study material. The app combines a JavaScript interface with FastAPI and Supabase.
 
-| Category | Technologies |
-|---|---|
-| Programming | Java, SQL, JavaScript |
-| Backend | Spring Boot, Spring Data JPA, REST APIs |
-| Frontend | React.js, HTML5, CSS3 |
-| Databases | MySQL, Supabase |
-| Tools | Git, GitHub, Docker, Jenkins, Swagger / OpenAPI, Linux |
+### [SmartResolve](https://github.com/akashkonakalla/SmartResolve-Complaint-Management-System)
 
-## Featured Software Projects
+I built a complaint management application with Jakarta Servlets and MySQL to handle complaint submissions and keep track of their status.
 
-### Patient Health Insights System
-**Java · Spring Boot · Spring Data JPA · React.js · MySQL**
+## More work
 
-A full-stack healthcare application for managing patient records and follow-up information. Includes RESTful CRUD operations, validation, exception handling, and API documentation.
+- [Automated Software Deployment](https://github.com/akashkonakalla/Automated-Software-Deployment-System) — I used Jenkins, Git and Docker to automate builds and deployments for a Node.js application.
+- [ATM Banking](https://github.com/akashkonakalla/atm-banking-system) and [Loan Banking](https://github.com/akashkonakalla/loan-banking-system) — Two Java console applications where I practiced modeling banking operations with classes and interfaces.
 
-[Source code](https://github.com/akashkonakalla/patient-health-insights)
+## Technical skills
 
-### SmartResolve — Complaint Management System
-**Java · Jakarta EE · Servlets · MySQL**
-
-A complaint-management application demonstrating Java web development and database-backed application workflows.
-
-[Source code](https://github.com/akashkonakalla/SmartResolve-Complaint-Management-System)
-
-### Personalized Learning Application — HCLTech Internship
-**GenAI · FastAPI · Supabase · JavaScript**
-
-An AI-assisted learning application developed during my software development internship, focused on personalized learning workflows.
-
-[Source code](https://github.com/akashkonakalla/HCL-Personalized-Learning-Application) · [Live application](https://personalized-learning-application.vercel.app)
-
-### Automated Software Deployment System
-**Jenkins · Docker · Node.js · Git**
-
-A project exploring automated build and deployment workflows using CI/CD tooling.
-
-[Source code](https://github.com/akashkonakalla/Automated-Software-Deployment-System)
-
-### Java Banking Applications
-**Java · Object-Oriented Programming**
-
-- [ATM Banking System](https://github.com/akashkonakalla/atm-banking-system)
-- [Loan Banking System](https://github.com/akashkonakalla/loan-banking-system)
-
-Console-based projects demonstrating Java fundamentals, control flow, interfaces, and object-oriented design.
-
----
-
-## Professional Experience
-
-**Software Development Intern — HCLTech**  
-*February 2026 – May 2026*
-
-Contributed to a Personalized Learning Application involving GenAI-assisted learning workflows and web application development.
+| Area | Technologies |
+| --- | --- |
+| Backend | Java, Spring Boot, Spring Data JPA, Jakarta Servlets, REST, OpenAPI |
+| Frontend | React, JavaScript, HTML, CSS |
+| Data | SQL, MySQL, Supabase |
+| Development and deployment | Git, GitHub, Linux, Docker, Jenkins |
 
 ## Education
 
-**B.Tech — Computer Science and Engineering**  
-Koneru Lakshmaiah Education Foundation (KLEF) · 2022–2026  
-CGPA: **9.17 / 10**
+**B.Tech in Computer Science and Engineering** · Koneru Lakshmaiah Education Foundation (KLEF)  
+2022–2026 · CGPA 9.17/10
 
-## Current Focus
-
-- Java, Spring Boot, Spring Data JPA, and REST API development
-- Data structures, algorithms, and problem solving
-- Relational database design and SQL
-- Building maintainable full-stack applications
-
-## Connect with Akash Konakalla
-
-- LinkedIn: [linkedin.com/in/akashkonakalla](https://www.linkedin.com/in/akashkonakalla/)
-- GitHub: [github.com/akashkonakalla](https://github.com/akashkonakalla)
-
----
-
-*Akash Konakalla · Java Backend Developer · Software Engineer · Spring Boot Developer*
+I'm currently working on relational database design, API design, data structures and algorithms.
