@@ -1,40 +1,82 @@
 # Akash Konakalla
 
-**Java Backend Developer · Hyderabad, India** · [LinkedIn](https://www.linkedin.com/in/akashkonakalla/)
+**Java Backend Developer · Spring Boot · REST APIs · MySQL**
 
-I build REST APIs with Java, Spring Boot and MySQL, and use React for the interfaces that connect to them. I'm open to backend and full-stack software engineering roles.
+I build REST APIs with Java and Spring Boot, and full-stack applications with React and MySQL. I'm based in Hyderabad, India, and open to backend and full-stack software engineering roles.
 
-## Selected projects
+[![GitHub profile](https://img.shields.io/badge/GitHub-akashkonakalla-181717?style=for-the-badge&logo=github)](https://github.com/akashkonakalla)
+[![Connect on LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/akashkonakalla/)
 
-### [Patient Health Insights](https://github.com/akashkonakalla/patient-health-insights)
+## Tech Stack
 
-I built a React dashboard and a Spring Boot API for managing patient records and tracking follow-ups. The API validates requests, handles errors and uses Spring Data JPA to store records in MySQL. I documented the endpoints with Swagger.
-
-### [Personalized Learning Application](https://github.com/akashkonakalla/HCL-Personalized-Learning-Application) · [Live demo](https://personalized-learning-application.vercel.app/)
-
-During my **HCLTech software development internship** (February–May 2026), I contributed to a learning app that uses generative AI to personalize study material. The app combines a JavaScript interface with FastAPI and Supabase.
-
-### [SmartResolve](https://github.com/akashkonakalla/SmartResolve-Complaint-Management-System)
-
-I built a complaint management application with Jakarta Servlets and MySQL to handle complaint submissions and keep track of their status.
-
-## More work
-
-- [Automated Software Deployment](https://github.com/akashkonakalla/Automated-Software-Deployment-System) — I used Jenkins, Git and Docker to automate builds and deployments for a Node.js application.
-- [ATM Banking](https://github.com/akashkonakalla/atm-banking-system) and [Loan Banking](https://github.com/akashkonakalla/loan-banking-system) — Two Java console applications where I practiced modeling banking operations with classes and interfaces.
-
-## Technical skills
+![Java, Spring Boot, React, JavaScript, HTML, CSS, MySQL, Git, GitHub, Docker, Jenkins and Linux](https://skillicons.dev/icons?i=java,spring,react,js,html,css,mysql,git,github,docker,jenkins,linux&perline=6)
 
 | Area | Technologies |
 | --- | --- |
-| Backend | Java, Spring Boot, Spring Data JPA, Jakarta Servlets, REST, OpenAPI |
+| Backend | Java, Spring Boot, Spring Data JPA, Jakarta Servlets, REST APIs, Swagger / OpenAPI |
 | Frontend | React, JavaScript, HTML, CSS |
-| Data | SQL, MySQL, Supabase |
-| Development and deployment | Git, GitHub, Linux, Docker, Jenkins |
+| Databases | SQL, MySQL, Supabase |
+| Development and deployment | Git, GitHub, Docker, Jenkins, Linux |
+
+## Featured Software Projects
+
+### Patient Health Insights System
+
+**Java · Spring Boot · Spring Data JPA · React · MySQL**
+
+A React dashboard and REST API for managing patient records and tracking follow-ups. The API includes request validation, exception handling and Swagger documentation.
+
+[Source code](https://github.com/akashkonakalla/patient-health-insights)
+
+### SmartResolve — Complaint Management System
+
+**Java · Jakarta EE · Servlets · MySQL**
+
+A database-backed Java web application for submitting complaints and tracking their status.
+
+[Source code](https://github.com/akashkonakalla/SmartResolve-Complaint-Management-System)
+
+### Personalized Learning Application
+
+**Generative AI · FastAPI · Supabase · JavaScript**
+
+A web application I contributed to during my HCLTech internship that uses generative AI to support personalized learning.
+
+[Source code](https://github.com/akashkonakalla/HCL-Personalized-Learning-Application) · [Live demo](https://personalized-learning-application.vercel.app/)
+
+### Automated Software Deployment System
+
+**Jenkins · Docker · Node.js · Git**
+
+A CI/CD project that automates builds and deployments for a Node.js application.
+
+[Source code](https://github.com/akashkonakalla/Automated-Software-Deployment-System)
+
+### Java Banking Applications
+
+**Java · Object-Oriented Programming**
+
+Console applications that model banking operations with classes and interfaces.
+
+[ATM Banking System](https://github.com/akashkonakalla/atm-banking-system) · [Loan Banking System](https://github.com/akashkonakalla/loan-banking-system)
+
+## Professional Experience
+
+**Software Development Intern · HCLTech**  
+February–May 2026
+
+I contributed to web development and AI-assisted learning workflows for the Personalized Learning Application.
 
 ## Education
 
-**B.Tech in Computer Science and Engineering** · Koneru Lakshmaiah Education Foundation (KLEF)  
-2022–2026 · CGPA 9.17/10
+**B.Tech in Computer Science and Engineering**  
+Koneru Lakshmaiah Education Foundation (KLEF) · 2022–2026 · **CGPA 9.17/10**
 
-I'm currently working on relational database design, API design, data structures and algorithms.
+## Current Focus
+
+- Designing REST APIs and relational databases for Spring Boot applications
+- Practicing data structures and algorithms in Java
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/akashkonakalla/)
