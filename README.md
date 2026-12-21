@@ -7,6 +7,13 @@ I build REST APIs with Java and Spring Boot, and full-stack applications with Re
 [![GitHub profile](https://img.shields.io/badge/GitHub-akashkonakalla-181717?style=for-the-badge&logo=github)](https://github.com/akashkonakalla)
 [![Connect on LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/akashkonakalla/)
 
+## Coding Practice
+
+I practice data structures and algorithms in Java and sharpen my SQL skills through coding challenges.
+
+[![LeetCode profile](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/akashkonakalla/)
+[![CodeChef profile](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/akashkonakalla)
+
 ## Tech Stack
 
 ![Java, Spring Boot, React, JavaScript, HTML, CSS, MySQL, Git, GitHub, Docker, Jenkins and Linux](https://skillicons.dev/icons?i=java,spring,react,js,html,css,mysql,git,github,docker,jenkins,linux&perline=6)
