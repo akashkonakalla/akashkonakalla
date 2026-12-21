@@ -86,4 +86,7 @@ Koneru Lakshmaiah Education Foundation (KLEF) · 2022–2026 · **CGPA 9.17/10**
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/akashkonakalla/)
+Open to Java backend and full-stack opportunities. Reach me on LinkedIn or by email.
+
+[![Connect on LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/akashkonakalla/)
+[![Email konakallaakash@gmail.com](https://img.shields.io/badge/Email-konakallaakash%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:konakallaakash@gmail.com)
